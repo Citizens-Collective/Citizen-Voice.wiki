@@ -1,5 +1,3 @@
-# A list of resources for web development & Good Practices
-
 ## Web Development
 
 * [Introduction to web development with Django](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Introduction)
