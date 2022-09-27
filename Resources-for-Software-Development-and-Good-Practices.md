@@ -21,3 +21,6 @@
 * [What to look for in a code review | eng-practices](https://google.github.io/eng-practices/review/reviewer/looking-for.html)
 * [Best Practices for Reviewing Pull Requests in GitHub - Rewind](https://rewind.com/blog/best-practices-for-reviewing-pull-requests-in-github/)
 * [Code Review Guidelines for Humans](https://phauer.com/2018/code-review-guidelines/)
+
+## Presentations & Other Documents
+Additional resources are available exclusively to the Citizen Voice Development team in a [shared directory.](https://drive.google.com/drive/folders/15KqRXQ7jd4UnfWGfcmxcD6WsFahUb9F-)
